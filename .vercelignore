@@ -1,0 +1,14 @@
+todo/
+resume/
+error-practice/
+pyproject.toml
+uv.lock
+.python-version
+requirements.md
+README.md
+AGENTS.md
+.agents/
+.venv/
+.vscode/
+.playwright-mcp/
+.streamlit/
